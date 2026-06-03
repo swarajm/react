@@ -1,3 +1,53 @@
-#heading{
-    color:red;
+#heading {
+  color: red;
+}
+#container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.search {
+  margin: 10px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+}
+.nav-items {
+  display: flex;
+  align-items: center;
+}
+.nav-items li {
+  list-style: none;
+  padding: 0 10px;
+}
+.logo {
+  width: 100px;
+  height: 100px;
+}
+.res-card,
+.shimmer-card {
+  width: 165px;
+  background-color: #f0f0f0;
+  padding: 5px;
+  margin: 5px;
+}
+.res-card:hover {
+  box-shadow: 1px solid red;
+  border: 1px solid black;
+}
+.res-img {
+  width: 100%;
+  height: 100px;
+}
+.res-container,
+.shimmer-container {
+  display: flex;
+  border: 1px solid black;
+  flex-wrap: wrap;
+}
+.user-card {
+  border: 1px solid black;
+  padding: 10px;
 }

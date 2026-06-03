@@ -15,15 +15,16 @@
   "type": "commonjs",
   "scripts": {
     "test": "jest",
-    "start":"npx parcel index.html",
-    "build":"npx parcel build index.html"
+    "start": "npx parcel index.html",
+    "build": "npx parcel build index.html"
   },
   "devDependencies": {
     "parcel": "^2.16.4"
   },
   "dependencies": {
     "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.16.0"
   },
   "browserslist": [
     "last 2 versions"
